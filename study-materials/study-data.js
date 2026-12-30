@@ -60,6 +60,17 @@
           keywords: 'oop solid sql dbms operating system networking osi tcp ip http git cheat sheet'
         },
         {
+          id: 'complete-professional-programming-notes',
+          title: 'Complete Professional Programming Notes',
+          description: 'Looking for comprehensive, professionally structured programming notes? Explore the complete collection of coding and technology notes covering multiple programming languages, frameworks, databases, computer science concepts, and development technologies.',
+          topic: 'Programming Concepts',
+          url: 'https://books.goalkicker.com/',
+          site: 'books.goalkicker.com',
+          cta: 'View Complete Notes',
+          updated: 'December 2026',
+          keywords: 'complete professional programming notes goalpicker books reference collection languages frameworks databases computer science external website'
+        },
+        {
           id: 'coding-interview-preparation',
           title: 'Coding Interview Preparation',
           description: 'Interview stages, how to communicate while coding, DSA revision priorities, STAR behavioural answers, system design basics and a 14-day revision plan.',

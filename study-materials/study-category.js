@@ -228,7 +228,47 @@
   }
 
   // ── Resource card ────────────────────────────────────────
+  // External reference: the whole card is one link that opens in a new tab.
+  function buildExternalCard(r) {
+    var host = r.site || String(r.url).replace(/^https?:\/\//, '').replace(/\/$/, '');
+    var ctaText = (r.cta || 'View resource') + ' \u2197';
+
+    return el('a', {
+      class: 'sm-res sm-res--external',
+      href: r.url,
+      target: '_blank',
+      rel: 'noopener noreferrer',
+      dataset: { resource: r.id },
+      'aria-label': r.title + ' \u2014 opens ' + host + ' in a new tab'
+    }, [
+      el('span', { class: 'sm-res-file sm-res-file--external', 'aria-hidden': 'true' }, [
+        el('span', { class: 'sm-res-file-icon', html: UI.icon('external') }),
+        el('span', { class: 'sm-res-file-type' }, 'WEB')
+      ]),
+      el('div', { class: 'sm-res-body' }, [
+        el('div', { class: 'sm-res-top' }, [
+          el('h3', { class: 'sm-res-title' }, r.title),
+          el('span', { class: 'sm-res-tag' }, r.topic)
+        ]),
+        el('p', { class: 'sm-res-desc' }, r.description),
+        el('p', { class: 'sm-res-meta' }, [
+          el('span', null, 'External website'),
+          el('span', null, host),
+          el('span', null, 'Updated ' + (r.updated || cat.updated || 'recently'))
+        ])
+      ]),
+      el('div', { class: 'sm-res-actions' }, [
+        el('span', { class: 'sm-btn sm-btn--primary' }, [
+          el('span', { class: 'sm-btn-icon', 'aria-hidden': 'true', html: UI.icon('external') }),
+          ctaText
+        ])
+      ])
+    ]);
+  }
+
   function buildResourceCard(r) {
+    if (r.url) return buildExternalCard(r);
+
     var sizeNode = el('span', { class: 'sm-res-size', dataset: { size: r.file } });
     var fileBase = String(r.file).split('/').pop();
 

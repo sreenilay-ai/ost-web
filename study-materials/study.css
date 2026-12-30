@@ -1219,6 +1219,28 @@ body.has-custom-cursor .sm-cursor { opacity: 0.95; }
   flex-shrink: 0;
 }
 
+/* ── External resource card (whole card is one link) ── */
+.sm-res--external {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+.sm-res--external:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+  border-radius: 16px;
+}
+.sm-res--external .sm-res-file--external {
+  background: rgba(201,169,110,0.14);
+  border-color: rgba(201,169,110,0.36);
+}
+.sm-res--external .sm-res-file-icon { display: block; width: 20px; height: 20px; }
+.sm-res--external:hover .sm-res-actions .sm-btn {
+  box-shadow: 0 8px 20px rgba(20,24,40,0.12);
+}
+.sm-res--external .sm-res-actions .sm-btn { transition: box-shadow 0.3s ease, transform 0.3s var(--ease); }
+.sm-res--external:hover .sm-res-actions .sm-btn { transform: translateX(2px); }
+
 /* ── Guard / placeholder states ── */
 .sm-state {
   max-width: 620px;
