@@ -20,6 +20,7 @@
     eye: '<svg viewBox="0 0 24 24" ' + STROKE + ' aria-hidden="true"><path d="M2.8 12s3.3-6 9.2-6 9.2 6 9.2 6-3.3 6-9.2 6-9.2-6-9.2-6Z"/><circle cx="12" cy="12" r="2.6"/></svg>',
     download: '<svg viewBox="0 0 24 24" ' + STROKE + ' aria-hidden="true"><path d="M12 4v10.5"/><path d="m7.8 10.5 4.2 4.2 4.2-4.2"/><path d="M4.5 18.5h15"/></svg>',
     close: '<svg viewBox="0 0 24 24" ' + STROKE + ' aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>',
+    external: '<svg viewBox="0 0 24 24" ' + STROKE + ' aria-hidden="true"><path d="M13.5 4.5H19.5V10.5"/><path d="M19.5 4.5 11 13"/><path d="M18 14.5v3.2a1.8 1.8 0 0 1-1.8 1.8H6.3a1.8 1.8 0 0 1-1.8-1.8V7.8A1.8 1.8 0 0 1 6.3 6h3.2"/></svg>',
     file: '<svg viewBox="0 0 24 24" ' + STROKE + ' aria-hidden="true"><path d="M6.5 3.5h7l4.5 4.5v12.5h-11.5V3.5Z"/><path d="M13.5 3.5V8H18"/><path d="M9 12.5h6M9 15.5h6"/></svg>'
   };
 
