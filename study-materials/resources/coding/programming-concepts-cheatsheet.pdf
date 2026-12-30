@@ -1,0 +1,210 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5844 >>
+stream
+BT /F2 8.50 Tf 0.788 0.663 0.431 rg 2.20 Tc 54.00 761.89 Td (CODING NOTES - CHEAT SHEET) Tj ET
+BT /F2 25.00 Tf 0.102 0.110 0.133 rg 54.00 731.89 Td (Programming Concepts Cheat Sheet) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 700.89 Td (Object-oriented design, SOLID principles, SQL, operating systems, computer networks and Git) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 684.89 Td (commands in one revision sheet.) Tj ET
+0.788 0.663 0.431 RG 1.60 w 54.00 660.89 m 116.00 660.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 638.89 Td (Use this sheet for last-minute revision before technical rounds and university exams. Each section lists the) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 623.39 Td (definitions and facts that are asked most often.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 596.89 Td (1. OBJECT-ORIENTED PROGRAMMING) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 587.89 m 541.28 587.89 l S
+0.950 0.940 0.920 rg 54.00 563.29 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 573.89 Td (Pillar) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 142.84 573.89 Td (Meaning) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 352.37 573.89 Td (Everyday example) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 553.29 Td (Encapsulation) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 553.29 Td (Bundle data and methods; hide internals behind) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 540.69 Td (an interface) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 553.29 Td (Private fields with public getters/setters) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 520.09 Td (Abstraction) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 520.09 Td (Expose what an object does, hide how it does it) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 520.09 Td (List interface with ArrayList implementation) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 499.49 Td (Inheritance) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 499.49 Td (Reuse behaviour by deriving a class from a) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 486.89 Td (base class) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 499.49 Td (Dog extends Animal) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 466.29 Td (Polymorphism) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 466.29 Td (One interface, many implementations) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 466.29 Td (draw\(\) behaves differently for Circle and) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 453.69 Td (Square) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 421.09 Td (Overloading is compile-time polymorphism \(same method name, different parameters\). Overriding is) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 405.59 Td (run-time polymorphism \(subclass replaces a superclass method, resolved via dynamic dispatch\). An) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 390.09 Td (abstract class can have state and constructors; an interface declares a contract and supports multiple) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 374.59 Td (inheritance of type.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 348.09 Td (2. SOLID PRINCIPLES) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 339.09 m 541.28 339.09 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 325.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 325.09 Td (Single Responsibility: a class should have one reason to change.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 307.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 307.79 Td (Open/Closed: open for extension, closed for modification.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 290.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 290.49 Td (Liskov Substitution: a subtype must be usable wherever its base type is expected.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 273.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 273.19 Td (Interface Segregation: prefer many small, focused interfaces over one large one.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 255.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 255.89 Td (Dependency Inversion: depend on abstractions, not on concrete implementations.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 228.59 Td (3. SQL QUICK REFERENCE) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 219.59 m 541.28 219.59 l S
+0.950 0.940 0.920 rg 54.00 194.99 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 205.59 Td (Clause) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 186.69 205.59 Td (Purpose) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 371.86 205.59 Td (Note) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 184.99 Td (SELECT / FROM) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 184.99 Td (Choose columns and table) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 184.99 Td (Execution starts here logically after) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 172.39 Td (WHERE) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 151.79 Td (WHERE) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 151.79 Td (Filter rows before grouping) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 151.79 Td (Cannot use aggregate functions) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 131.19 Td (GROUP BY / HAVING) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 131.19 Td (Aggregate rows, then filter groups) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 131.19 Td (HAVING filters aggregates) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 110.59 Td (ORDER BY) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 110.59 Td (Sort the result) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 110.59 Td (ASC by default) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6222 >>
+stream
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 765.89 Td (LIMIT / OFFSET) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 765.89 Td (Paginate results) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 765.89 Td (Dialect names vary) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 745.29 Td (JOIN) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 745.29 Td (Combine rows from tables) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 745.29 Td (INNER, LEFT, RIGHT, FULL, CROSS) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 712.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 712.69 Td (Logical execution order: FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY ->) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 697.89 Td (LIMIT.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 680.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 680.59 Td (ACID: Atomicity, Consistency, Isolation, Durability - the guarantees of a reliable transaction.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 663.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 663.29 Td (Normalisation removes redundancy: 1NF atomic values, 2NF no partial dependency, 3NF no transitive) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 648.49 Td (dependency.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 631.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 631.19 Td (Indexes speed up reads on filtered or joined columns but add cost to writes.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 603.89 Td (4. OPERATING SYSTEMS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 594.89 m 541.28 594.89 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 580.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 580.89 Td (Process vs thread: a process has its own address space; threads share the address space of their) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 566.09 Td (process.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 548.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 548.79 Td (Context switch saves the state of one process and restores another; it is pure overhead.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 531.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 531.49 Td (Scheduling: FCFS, SJF, Round Robin \(time slice\), Priority scheduling. Know average waiting time) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 516.69 Td (calculations.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 499.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 499.39 Td (Deadlock needs four conditions: mutual exclusion, hold and wait, no preemption, circular wait.) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 484.59 Td (Prevention breaks at least one.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 467.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 467.29 Td (Paging maps logical pages to physical frames through a page table; a TLB caches recent translations.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 449.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 449.99 Td (Thrashing happens when the working set does not fit in memory and the system spends most time) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 435.19 Td (paging.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 407.89 Td (5. COMPUTER NETWORKS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 398.89 m 541.28 398.89 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 384.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 384.89 Td (OSI has seven layers: Physical, Data Link, Network, Transport, Session, Presentation, Application.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 367.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 367.59 Td (TCP is connection-oriented, reliable, ordered and does three-way handshake \(SYN, SYN-ACK, ACK\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 350.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 350.29 Td (UDP is connectionless and unreliable, with low overhead - used for streaming, DNS and games.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 332.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 332.99 Td (HTTP status codes: 200 OK, 201 Created, 301 Moved Permanently, 400 Bad Request, 401) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 318.19 Td (Unauthorized, 403 Forbidden, 404 Not Found, 500 Server Error.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 300.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 300.89 Td (DNS resolves hostnames to IP addresses; ARP resolves IP addresses to MAC addresses on a local) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 286.09 Td (network.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 268.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 268.79 Td (Private IP ranges: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 241.49 Td (6. GIT ESSENTIALS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 232.49 m 541.28 232.49 l S
+0.950 0.940 0.920 rg 54.00 207.89 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 218.49 Td (Command) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 245.17 218.49 Td (What it does) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 197.89 Td (git status) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 197.89 Td (Show modified and staged files) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 177.29 Td (git add -p) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 177.29 Td (Stage changes hunk by hunk) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 156.69 Td (git commit -m "msg") Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 156.69 Td (Record staged changes with a message) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 136.09 Td (git pull --rebase) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 136.09 Td (Fetch and replay local commits on top) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 115.49 Td (git switch -c feature/x) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 115.49 Td (Create and switch to a new branch) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1971 >>
+stream
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 765.89 Td (git log --oneline --graph) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 765.89 Td (Compact visual history) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 745.29 Td (git stash / git stash pop) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 745.29 Td (Temporarily shelve and restore changes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 724.69 Td (git revert <sha>) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 724.69 Td (Create a new commit that undoes an old one) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 686.09 Td (7. CLEAN CODE CHECKLIST) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 677.09 m 541.28 677.09 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 663.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 663.09 Td (Names describe intent: userCount, not n or temp.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 645.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 645.79 Td (Functions do one thing and stay short; avoid deep nesting with early returns.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 628.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 628.49 Td (Avoid magic numbers; give constants a name.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 611.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 611.19 Td (Handle errors explicitly; never swallow exceptions silently.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 593.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 593.89 Td (Write comments for why, not what; let code explain the how.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 576.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 576.59 Td (Add tests for edge cases: empty, one item, duplicates, very large and invalid input.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000474 00000 n 
+0000006370 00000 n 
+0000006512 00000 n 
+0000012786 00000 n 
+0000012929 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+14953
+%%EOF

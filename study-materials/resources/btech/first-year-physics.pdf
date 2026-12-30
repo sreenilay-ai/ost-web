@@ -1,0 +1,184 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5750 >>
+stream
+BT /F2 8.50 Tf 0.788 0.663 0.431 rg 2.20 Tc 54.00 761.89 Td (B.TECH NOTES - FIRST YEAR) Tj ET
+BT /F2 25.00 Tf 0.102 0.110 0.133 rg 54.00 731.89 Td (Engineering Physics) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 700.89 Td (Wave optics, lasers, fibre optics, electromagnetism, quantum mechanics and semiconductors) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 684.89 Td (in a concise first-year revision guide.) Tj ET
+0.788 0.663 0.431 RG 1.60 w 54.00 660.89 m 116.00 660.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 638.89 Td (Engineering Physics for first-year B.Tech students usually covers optics, modern physics,) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 623.39 Td (electromagnetism and semiconductor fundamentals. Focus on definitions, derivations and numerical) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 607.89 Td (problem types.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 581.39 Td (1. WAVE OPTICS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 572.39 m 541.28 572.39 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 558.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 558.39 Td (Interference is the superposition of two coherent waves producing alternate bright and dark fringes.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 541.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 541.09 Td (Young double-slit: fringe width beta = lambda * D / d, where D is the distance to the screen and d is the) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 526.29 Td (slit separation.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 508.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 508.99 Td (Condition for constructive interference: path difference = n * lambda. Destructive: path difference = \(2n) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 494.19 Td (+ 1\) * lambda / 2.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 476.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 476.89 Td (Newton's rings: radius of the nth dark ring r_n = sqrt\(n * lambda * R\) for air film between lens and glass) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 462.09 Td (plate.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 444.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 444.79 Td (Diffraction: single-slit minima occur at a * sin\(theta\) = n * lambda; the central maximum is twice as wide) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 429.99 Td (as the others.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 412.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 412.69 Td (Fraunhofer vs Fresnel diffraction: parallel rays with lens vs diverging rays without lens.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 395.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 395.39 Td (Polarisation: Brewster law tan\(theta_p\) = n; Malus law I = I0 * cos^2\(theta\).) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 368.09 Td (2. LASERS AND FIBRE OPTICS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 359.09 m 541.28 359.09 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 345.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 345.09 Td (Laser properties: monochromatic, coherent, highly directional and intense.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 327.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 327.79 Td (Stimulated emission: an incident photon triggers an excited atom to emit an identical photon in phase) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 312.99 Td (and direction.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 295.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 295.69 Td (Population inversion: more atoms in the excited state than the ground state; achieved by pumping.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 278.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 278.39 Td (Three-level laser example: ruby laser. Four-level laser example: He-Ne laser \(633 nm\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 261.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 261.09 Td (Applications: cutting, welding, barcode scanners, fibre communication, medicine.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 243.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 243.79 Td (Optical fibre structure: core with higher refractive index, cladding with lower refractive index, protective) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 228.99 Td (buffer.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 211.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 211.69 Td (Acceptance angle: sin\(theta_a\) = sqrt\(n_core^2 - n_clad^2\); numerical aperture NA = sqrt\(n_core^2 -) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 196.89 Td (n_clad^2\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 179.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 179.59 Td (Types: single-mode \(small core, long distance\) and multimode \(larger core, short distance\).) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 152.29 Td (3. ELECTROMAGNETISM) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 143.29 m 541.28 143.29 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 129.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 129.29 Td (Gauss law for electricity: closed surface integral of E . dA = q_enclosed / epsilon_0.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 111.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 111.99 Td (Gauss law for magnetism: closed surface integral of B . dA = 0 \(no magnetic monopoles\).) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6479 >>
+stream
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 765.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 765.89 Td (Faraday law: closed loop integral of E . dl = -d\(phi_B\)/dt.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 748.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 748.59 Td (Ampere-Maxwell law: closed loop integral of B . dl = mu_0 * I + mu_0 * epsilon_0 * d\(phi_E\)/dt.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 731.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 731.29 Td (Maxwell equations unify electricity and magnetism and predict electromagnetic waves travelling at c = 1) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 716.49 Td (/ sqrt\(mu_0 * epsilon_0\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 699.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 699.19 Td (Poynting vector S = E x H / mu_0 gives the direction and rate of energy flow.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 681.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 681.89 Td (Boundary conditions: tangential components of E and H are continuous; normal components of D and B) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 667.09 Td (are continuous without surface charge or current.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 639.79 Td (4. QUANTUM MECHANICS BASICS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 630.79 m 541.28 630.79 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 616.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 616.79 Td (Photoelectric effect: E = h*f = h*c/lambda; maximum kinetic energy K_max = h*f - phi, where phi is the) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 601.99 Td (work function.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 584.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 584.69 Td (de Broglie wavelength: lambda = h / p = h / \(m*v\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 567.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 567.39 Td (Heisenberg uncertainty principle: delta_x * delta_p >= h / \(4*pi\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 550.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 550.09 Td (Schrodinger time-independent equation: d^2 psi/dx^2 + \(2m/hbar^2\)\(E - V\) psi = 0.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 532.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 532.79 Td (Particle in a one-dimensional box of length L: E_n = n^2 * h^2 / \(8 * m * L^2\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 515.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 515.49 Td (Wavefunction must be single-valued, continuous and normalisable; probability density is |psi|^2.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 488.19 Td (5. SEMICONDUCTOR PHYSICS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 479.19 m 541.28 479.19 l S
+0.950 0.940 0.920 rg 54.00 454.59 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 465.19 Td (Term) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 186.69 465.19 Td (Key fact) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 444.59 Td (Intrinsic semiconductor) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 444.59 Td (Pure material; electrons = holes = ni) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 423.99 Td (Extrinsic n-type) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 423.99 Td (Group V donor doping; electrons are majority carriers) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 403.39 Td (Extrinsic p-type) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 403.39 Td (Group III acceptor doping; holes are majority carriers) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 382.79 Td (Energy gap) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 382.79 Td (Si ~1.1 eV, Ge ~0.7 eV, GaAs ~1.4 eV at room temperature) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 362.19 Td (PN junction) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 362.19 Td (Diffusion creates a depletion region and built-in potential barrier) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 341.59 Td (Forward bias) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 341.59 Td (Barrier lowers, depletion width shrinks, current flows) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 320.99 Td (Reverse bias) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 320.99 Td (Barrier increases, tiny saturation current flows) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 300.39 Td (Zener diode) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 300.39 Td (Operates in reverse breakdown as a voltage regulator) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 267.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 267.79 Td (Hall effect: V_H = \(R_H * I * B\) / t; sign of the Hall voltage identifies the majority carrier type.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 250.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 250.49 Td (LED works in forward bias; photodiode works in reverse bias.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 233.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 233.19 Td (BJT has emitter, base and collector; current gain beta = I_C / I_B.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 215.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 215.89 Td (Understand input, output and transfer characteristics curves for diodes and transistors.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 188.59 Td (6. NUMERICAL PROBLEM CHECKLIST) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 179.59 m 541.28 179.59 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 165.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 165.59 Td (Write the given values with units, convert nm to m and eV to joules \(1 eV = 1.602e-19 J\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 148.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 148.29 Td (Fringe width, diffraction minima, acceptance angle, photoelectric energy and energy levels are the most) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 133.49 Td (repeated numerical types.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 116.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 116.19 Td (Draw a neat ray diagram for every optics answer; label slits, screen distance and fringe positions.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 372 >>
+stream
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 765.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 765.89 Td (For derivation questions, state the assumptions and boundary conditions before starting.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000474 00000 n 
+0000006276 00000 n 
+0000006418 00000 n 
+0000012949 00000 n 
+0000013092 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+13516
+%%EOF

@@ -1,0 +1,205 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5694 >>
+stream
+BT /F2 8.50 Tf 0.788 0.663 0.431 rg 2.20 Tc 54.00 761.89 Td (CODING NOTES - PROBLEM SOLVING) Tj ET
+BT /F2 25.00 Tf 0.102 0.110 0.133 rg 54.00 731.89 Td (Problem-Solving Patterns) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 700.89 Td (A practical playbook of repeatable techniques: two pointers, sliding window, hashing, binary) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 684.89 Td (search, recursion, dynamic programming and greedy methods.) Tj ET
+0.788 0.663 0.431 RG 1.60 w 54.00 660.89 m 116.00 660.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 638.89 Td (Most interview problems are variations of a small set of patterns. Learning to recognise the pattern behind) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 623.39 Td (a problem is more useful than memorising individual solutions.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 596.89 Td (1. A FIVE-STEP APPROACH TO ANY PROBLEM) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 587.89 m 541.28 587.89 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 573.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 573.89 Td (Clarify: restate the problem, confirm input types, output format, edge cases and constraints.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 556.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 556.59 Td (Explore examples: walk through two or three small inputs by hand, including one tricky case.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 539.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 539.29 Td (Choose a pattern: match constraints and structure to a known technique \(see the table at the end\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 521.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 521.99 Td (Code and narrate: write clean code with meaningful names; state invariants out loud.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 504.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 504.69 Td (Test: dry-run the sample, edge cases, duplicates, negatives, empty input and maximum size.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 477.39 Td (2. TWO POINTERS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 468.39 m 541.28 468.39 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 454.39 Td (Use two indices that move through the data, either towards each other \(opposite ends\) or in the same) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 438.89 Td (direction \(fast and slow\). It usually turns an O\(n^2\) brute force into O\(n\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 418.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 418.39 Td (Opposite ends: sorted array two-sum, container with most water, valid palindrome, reversing in place.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 401.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 401.09 Td (Same direction: remove duplicates from a sorted array, move zeroes, merge two sorted arrays.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 383.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 383.79 Td (Fast and slow: middle of a linked list, cycle detection, find the k-th node from the end.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 366.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 366.49 Td (Precondition for opposite-end sum problems: the array must be sorted or sortable.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 339.19 Td (3. SLIDING WINDOW) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 330.19 m 541.28 330.19 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 316.19 Td (Maintain a window [left, right] over a contiguous section of an array or string. Expand right, and shrink left) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 300.69 Td (while the window violates the condition. Each element enters and leaves the window at most once, so the) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 285.19 Td (total work is O\(n\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 264.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 264.69 Td (Fixed-size window: maximum sum of k consecutive elements, average of every subarray of size k.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 247.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 247.39 Td (Variable-size window: longest substring without repeating characters, minimum window containing a) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 232.59 Td (target.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 215.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 215.29 Td (Track state with a hash map of counts and a counter of how many conditions are currently satisfied.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 197.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 197.99 Td (When shrinking, update the state for the element leaving the window before incrementing left.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 170.69 Td (4. HASHING AND FREQUENCY MAPS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 161.69 m 541.28 161.69 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 147.69 Td (When a problem asks about duplicates, pairs, grouping or "have I seen this before", a hash map or set) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 132.19 Td (often removes a nested loop.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 111.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 111.69 Td (Two-sum on an unsorted array: store value -> index while scanning; check for target - current.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6355 >>
+stream
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 765.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 765.89 Td (Anagrams and permutations: compare character frequency arrays or use sorted strings as keys.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 748.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 748.59 Td (Subarray sums equal to k: store prefix sum counts; look up prefix - k.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 731.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 731.29 Td (Longest consecutive sequence: insert all numbers into a set and start counting only from numbers with) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 716.49 Td (no left neighbour.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 689.19 Td (5. BINARY SEARCH ON THE ANSWER) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 680.19 m 541.28 680.19 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 666.19 Td (If the answer is a number in a known range and you can test whether a candidate answer is feasible,) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 650.69 Td (binary search the answer space. The feasibility check is often greedy \(for example, can we ship all) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 635.19 Td (packages in D days with capacity C?\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 614.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 614.69 Td (Define low and high as the inclusive range of possible answers.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 597.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 597.39 Td (Write a clear predicate feasible\(x\) that returns true for all x at or above the threshold.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 580.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 580.09 Td (Use while low < high, compute mid, and keep the half that can still contain the answer.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 562.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 562.79 Td (Return low after the loop. Complexity is O\(check cost * log range\).) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 535.49 Td (6. RECURSION AND BACKTRACKING) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 526.49 m 541.28 526.49 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 512.49 Td (Recursion solves a problem by reducing it to smaller instances of the same problem. Always identify the) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 496.99 Td (base case first, then the recursive relation, then the state that changes.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 476.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 476.49 Td (Backtracking template: choose -> explore -> un-choose, with a pruning condition to stop early.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 459.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 459.19 Td (Subsets and combinations: at each index, branch on "include" or "exclude" the current item.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 441.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 441.89 Td (Permutations: swap elements in place and recurse, then swap back; use a used[] array when order) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 427.09 Td (matters.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 409.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 409.79 Td (Grid search: mark a cell visited before recursing and restore it after returning if the same cell may be) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 394.99 Td (reused.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 377.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 377.69 Td (Watch the recursion depth; deep recursion can overflow the call stack on large inputs.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 350.39 Td (7. DYNAMIC PROGRAMMING) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 341.39 m 541.28 341.39 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 327.39 Td (Dynamic programming applies when a problem has overlapping subproblems and optimal substructure.) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 311.89 Td (Define the state precisely, write the recurrence, then decide whether a top-down memoised version or a) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 296.39 Td (bottom-up table is clearer.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 275.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 275.89 Td (State: what do the indices represent? Example: dp[i] = best answer using the first i items.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 258.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 258.59 Td (Transition: how dp[i] is built from earlier states.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 241.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 241.29 Td (Base case and initialisation: fill unreachable states with a sentinel, not zero.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 223.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 223.99 Td (Order: bottom-up loops must visit dependencies before dependants.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 206.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 206.69 Td (Space optimisation: keep only the previous row or previous two values when the transition allows it.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 189.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 189.39 Td (Classic problems: climbing stairs, house robber, coin change, 0/1 knapsack, longest common) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 174.59 Td (subsequence, edit distance, longest increasing subsequence.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 147.29 Td (8. GREEDY METHODS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 138.29 m 541.28 138.29 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 124.29 Td (A greedy algorithm builds a solution step by step, always taking the locally best choice. It is correct only) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 108.79 Td (when you can argue that the greedy choice can always be part of some optimal solution \(exchange) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3266 >>
+stream
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 765.89 Td (argument\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 745.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 745.39 Td (Interval scheduling: sort by end time and pick the earliest finishing compatible interval.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 728.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 728.09 Td (Coin change with canonical denominations, activity selection, fractional knapsack, minimum meeting) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 713.29 Td (rooms.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 695.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 695.99 Td (If local choices can block a better global outcome \(for example 0/1 knapsack or arbitrary coin systems\),) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 681.19 Td (use DP instead.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 653.89 Td (9. PATTERN SELECTION GUIDE) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 644.89 m 541.28 644.89 l S
+0.950 0.940 0.920 rg 54.00 620.29 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 630.89 Td (Clue in the problem) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 293.89 630.89 Td (First pattern to try) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 610.29 Td (Sorted array or pair sum) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 610.29 Td (Two pointers / binary search) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 589.69 Td (Contiguous subarray or substring) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 589.69 Td (Sliding window / prefix sums) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 569.09 Td (Duplicates, pairs, grouping) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 569.09 Td (Hash map / set) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 548.49 Td (Minimum or maximum feasible value) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 548.49 Td (Binary search on answer) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 527.89 Td (All combinations, permutations, paths) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 527.89 Td (Backtracking / DFS) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 507.29 Td (Count ways, optimal value with choices) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 507.29 Td (Dynamic programming) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 486.69 Td (Locally best choice with exchange proof) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 486.69 Td (Greedy) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 466.09 Td (Top k, merge k lists, scheduling) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 293.89 466.09 Td (Heap / priority queue) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 433.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 433.49 Td (Say the brute-force complexity first, then name the pattern and the improvement it brings.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 416.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 416.19 Td (If you get stuck for more than ten minutes, write the brute force and look for repeated work to eliminate.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000474 00000 n 
+0000006220 00000 n 
+0000006362 00000 n 
+0000012769 00000 n 
+0000012912 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+16231
+%%EOF

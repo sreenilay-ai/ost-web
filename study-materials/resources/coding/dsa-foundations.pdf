@@ -1,0 +1,259 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5832 >>
+stream
+BT /F2 8.50 Tf 0.788 0.663 0.431 rg 2.20 Tc 54.00 761.89 Td (CODING NOTES - DATA STRUCTURES & ALGORITHMS) Tj ET
+BT /F2 25.00 Tf 0.102 0.110 0.133 rg 54.00 731.89 Td (DSA Foundations) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 700.89 Td (Complexity analysis, core data structures, trees, graphs, sorting and a revision checklist for) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 684.89 Td (coding interviews.) Tj ET
+0.788 0.663 0.431 RG 1.60 w 54.00 660.89 m 116.00 660.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 638.89 Td (This guide condenses the data structures and algorithms topics you are expected to know for coding) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 623.39 Td (interviews and university exams. Read each section, then solve two or three problems on the same topic) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 607.89 Td (before moving on.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 581.39 Td (1. ANALYSING ALGORITHMS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 572.39 m 541.28 572.39 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 558.39 Td (Big-O describes how running time or memory grows as input size n grows. Drop constant factors and) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 542.89 Td (lower-order terms: 3n^2 + 5n + 2 becomes O\(n^2\). Always state what n represents \(nodes, elements,) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 527.39 Td (edges, bits\).) Tj ET
+0.950 0.940 0.920 rg 54.00 496.29 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 506.89 Td (Complexity) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 142.84 506.89 Td (Name) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 240.29 506.89 Td (Typical example) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 486.29 Td (O\(1\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 486.29 Td (Constant) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 486.29 Td (Array index, hash lookup \(average\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 465.69 Td (O\(log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 465.69 Td (Logarithmic) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 465.69 Td (Binary search, balanced BST search) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 445.09 Td (O\(n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 445.09 Td (Linear) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 445.09 Td (Single pass over an array or linked list) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 424.49 Td (O\(n log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 424.49 Td (Linearithmic) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 424.49 Td (Merge sort, heap sort, efficient sorting) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 403.89 Td (O\(n^2\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 403.89 Td (Quadratic) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 403.89 Td (Nested loops over the same array) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 383.29 Td (O\(2^n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 383.29 Td (Exponential) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 383.29 Td (Naive recursion on subsets of n items) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 362.69 Td (O\(n!\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 142.84 362.69 Td (Factorial) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 240.29 362.69 Td (Generating all permutations) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 330.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 330.09 Td (Time complexity: count how many times the dominant operation runs in terms of n.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 312.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 312.79 Td (Space complexity: count extra memory beyond the input, including the recursion stack.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 295.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 295.49 Td (Amortised cost: a dynamic array append is O\(1\) amortised even though occasional resizes are O\(n\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 278.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 278.19 Td (Best, average and worst case can differ; interviews normally ask for worst case unless stated otherwise.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 250.89 Td (2. ARRAYS AND STRINGS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 241.89 m 541.28 241.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 227.89 Td (Arrays give O\(1\) random access but O\(n\) insertion or deletion in the middle. Strings are arrays of) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 212.39 Td (characters in most languages and are usually immutable, so repeated concatenation can be O\(n^2\). Use a) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 196.89 Td (list or StringBuilder when building strings in a loop.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 176.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 176.39 Td (Prefix sums: precompute cumulative sums to answer range-sum queries in O\(1\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 159.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 159.09 Td (Two pointers: one pointer at each end for pair sums, palindrome checks or in-place reversal.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 141.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 141.79 Td (In-place compaction: move the write pointer ahead only when the current element is kept.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 124.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 124.49 Td (String hashing: compare substrings in O\(1\) with rolling hashes when needed.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6924 >>
+stream
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 759.89 Td (3. LINKED LISTS, STACKS AND QUEUES) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 750.89 m 541.28 750.89 l S
+0.950 0.940 0.920 rg 54.00 726.29 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 736.89 Td (Structure) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 176.95 736.89 Td (Access) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 245.17 736.89 Td (Insert / delete) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 352.37 736.89 Td (Best used for) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 716.29 Td (Singly linked list) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 716.29 Td (O\(n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 716.29 Td (O\(1\) at head with) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 703.69 Td (pointer) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 716.29 Td (Frequent front insertion, no random access) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 683.09 Td (Stack \(LIFO\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 683.09 Td (O\(1\) top) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 683.09 Td (O\(1\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 683.09 Td (Undo history, DFS, bracket matching) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 662.49 Td (Queue \(FIFO\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 662.49 Td (O\(1\) front) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 662.49 Td (O\(1\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 662.49 Td (BFS, task scheduling, sliding window) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 641.89 Td (Deque) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 641.89 Td (O\(1\) ends) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 245.17 641.89 Td (O\(1\) ends) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 352.37 641.89 Td (Monotonic queue, sliding window maximum) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 609.29 Td (Classic linked-list techniques: dummy head node to simplify edge cases, fast and slow pointers to find the) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 593.79 Td (middle or detect a cycle \(Floyd algorithm\), and reversing a list with three pointers \(prev, current, next\).) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 567.29 Td (4. HASH TABLES) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 558.29 m 541.28 558.29 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 544.29 Td (A hash table stores key-value pairs and provides O\(1\) average lookup, insertion and deletion, with O\(n\)) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 528.79 Td (worst case when many keys collide. Know how collisions are handled: separate chaining \(buckets holding) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 513.29 Td (lists\) and open addressing \(linear probing, quadratic probing, double hashing\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 492.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 492.79 Td (Frequency counting: count characters or numbers before deciding duplicates, anagrams or majorities.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 475.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 475.49 Td (Complement lookup: for target sum problems, store seen values and check if target - current exists.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 458.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 458.19 Td (Grouping: map a canonical key \(sorted word, pattern signature\) to a list of items.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 440.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 440.89 Td (Remember that hash map iteration order is not usually sorted; sort the keys when output order matters.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 413.59 Td (5. TREES AND HEAPS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 404.59 m 541.28 404.59 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 390.59 Td (A binary tree has at most two children per node. A binary search tree \(BST\) keeps left subtree values) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 375.09 Td (smaller and right subtree values larger, giving O\(h\) search where h is tree height \(O\(log n\) when balanced,) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 359.59 Td (O\(n\) in the worst case\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 339.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 339.09 Td (Traversals: preorder \(node, left, right\), inorder \(left, node, right - sorted order in a BST\), postorder \(left,) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 324.29 Td (right, node\), level order \(BFS with a queue\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 306.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 306.99 Td (Balanced trees: AVL trees and red-black trees keep height O\(log n\) using rotations.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 289.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 289.69 Td (Heaps: complete binary trees stored in arrays. Min-heap root is the smallest element; push and pop are) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 274.89 Td (O\(log n\), peek is O\(1\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 257.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 257.59 Td (Use a heap for top-k problems, merging k sorted lists and priority scheduling.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 240.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 240.29 Td (Trie: prefix tree for dictionaries and autocomplete; lookup is O\(length of word\).) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 212.99 Td (6. GRAPHS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 203.99 m 541.28 203.99 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 189.99 Td (Represent a graph with an adjacency list \(O\(V + E\) memory, best for sparse graphs\) or an adjacency) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 174.49 Td (matrix \(O\(V^2\) memory, O\(1\) edge lookup, best for dense graphs\).) Tj ET
+0.950 0.940 0.920 rg 54.00 143.39 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 153.99 Td (Algorithm) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 167.20 153.99 Td (Time) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 284.15 153.99 Td (Use when) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 133.39 Td (BFS) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 167.20 133.39 Td (O\(V + E\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 284.15 133.39 Td (Shortest path in an unweighted graph, level-order traversal) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 112.79 Td (DFS) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 167.20 112.79 Td (O\(V + E\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 284.15 112.79 Td (Connected components, cycle detection, topological sort) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5911 >>
+stream
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 765.89 Td (Dijkstra) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 167.20 765.89 Td (O\(\(V + E\) log V\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 284.15 765.89 Td (Shortest path with non-negative edge weights) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 745.29 Td (Bellman-Ford) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 167.20 745.29 Td (O\(V * E\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 284.15 745.29 Td (Negative edge weights, negative cycle detection) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 724.69 Td (Union-Find) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 167.20 724.69 Td (~O\(1\) amortised) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 284.15 724.69 Td (Dynamic connectivity, Kruskal minimum spanning tree) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 692.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 692.09 Td (Topological sort works on directed acyclic graphs \(DAGs\) and gives a valid dependency order.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 674.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 674.79 Td (Flood fill is DFS or BFS on a grid; mark cells visited before pushing them to avoid duplicates.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 657.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 657.49 Td (For grid problems, define direction arrays and check bounds before accessing neighbours.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 630.19 Td (7. SORTING AND SEARCHING) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 621.19 m 541.28 621.19 l S
+0.950 0.940 0.920 rg 54.00 596.59 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 607.19 Td (Algorithm) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 186.69 607.19 Td (Average time) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 279.28 607.19 Td (Worst time) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 371.86 607.19 Td (Stable) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 440.08 607.19 Td (Space) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 586.59 Td (Bubble / Insertion) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 586.59 Td (O\(n^2\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 279.28 586.59 Td (O\(n^2\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 586.59 Td (Yes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 440.08 586.59 Td (O\(1\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 565.99 Td (Selection) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 565.99 Td (O\(n^2\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 279.28 565.99 Td (O\(n^2\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 565.99 Td (No) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 440.08 565.99 Td (O\(1\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 545.39 Td (Merge sort) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 545.39 Td (O\(n log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 279.28 545.39 Td (O\(n log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 545.39 Td (Yes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 440.08 545.39 Td (O\(n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 524.79 Td (Quick sort) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 524.79 Td (O\(n log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 279.28 524.79 Td (O\(n^2\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 524.79 Td (No) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 440.08 524.79 Td (O\(log n\) stack) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 504.19 Td (Heap sort) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 504.19 Td (O\(n log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 279.28 504.19 Td (O\(n log n\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 504.19 Td (No) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 440.08 504.19 Td (O\(1\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 483.59 Td (Counting sort) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 186.69 483.59 Td (O\(n + k\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 279.28 483.59 Td (O\(n + k\)) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 371.86 483.59 Td (Yes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 440.08 483.59 Td (O\(k\)) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 450.99 Td (Binary search needs a monotonic predicate. Beyond searching a sorted array, it can find the first true) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 435.49 Td (value, the boundary between feasible and infeasible, or the minimum capacity that satisfies a condition.) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 419.99 Td (Use mid = low + \(high - low\) // 2 to avoid overflow in fixed-width languages.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 393.49 Td (8. REVISION CHECKLIST) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 384.49 m 541.28 384.49 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 370.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 370.49 Td (I can derive time and space complexity for a solution before writing code.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 353.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 353.19 Td (I can implement BFS, DFS, binary search, merge sort and a heap-based top-k solution from memory.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 335.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 335.89 Td (I know the trade-offs between arrays, linked lists, hash maps, trees and heaps.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 318.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 318.59 Td (I handle empty inputs, single-element inputs, duplicates and very large inputs.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 301.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 301.29 Td (I can explain my approach in plain English before coding and test it on a small example.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000474 00000 n 
+0000006358 00000 n 
+0000006500 00000 n 
+0000013476 00000 n 
+0000013619 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+19583
+%%EOF

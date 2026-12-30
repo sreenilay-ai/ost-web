@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Materials — Open Source Tech</title>
+  <meta name="description"
+    content="Curated study materials from Open Source Tech. Explore Coding Notes and B.Tech Notes today — more collections are coming soon." />
+  <meta name="author" content="Open Source Tech Community" />
+  <meta property="og:title" content="Study Materials — Open Source Tech" />
+  <meta property="og:description" content="Curated notes, reference docs and exam-ready guides for students and developers." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Outfit:wght@200;300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="study-materials/study.css" />
+  <link rel="icon" href="opensource tech logo.jpeg" type="image/jpeg" />
+  <meta name="theme-color" content="#C9A96E" />
+</head>
+
+<body data-page="hub">
+  <a class="sm-skip" href="#main">Skip to content</a>
+  <div class="sm-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="sm-nav">
+    <a class="sm-brand" href="index.html" aria-label="Open Source Tech — home">
+      <span class="sm-brand-chip">
+        <img src="opensource tech logo.jpeg" alt="" width="36" height="36" />
+      </span>
+      <span class="sm-brand-name">Open Source Tech</span>
+    </a>
+    <nav class="sm-nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="study-materials.html" class="is-active" aria-current="page">Study Materials</a>
+    </nav>
+    <a class="sm-nav-cta" href="https://chat.whatsapp.com/BqyJTWr9iXh6Z7IisCwiUT" target="_blank" rel="noopener">
+      Join Community
+    </a>
+  </header>
+
+  <main id="main" class="sm-main">
+    <!-- Hero -->
+    <section class="sm-hero" aria-labelledby="hub-title">
+      <div class="sm-hero-copy">
+        <p class="sm-eyebrow">Knowledge Hub</p>
+        <h1 class="sm-hero-title" id="hub-title">Study <em>Materials</em></h1>
+        <p class="sm-hero-sub">
+          Curated notes, reference docs and exam-ready guides from the Open Source Tech community.
+          Start with Coding Notes or B.Tech Notes — four more collections are on the way.
+        </p>
+      </div>
+      <dl class="sm-hero-stats" aria-label="Collection overview">
+        <div class="sm-hero-stat">
+          <dt>Available now</dt>
+          <dd id="stat-available">2</dd>
+        </div>
+        <div class="sm-hero-stat">
+          <dt>Coming soon</dt>
+          <dd id="stat-soon">4</dd>
+        </div>
+        <div class="sm-hero-stat">
+          <dt>Resources live</dt>
+          <dd id="stat-resources">8</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Categories -->
+    <section class="sm-hub" aria-label="Study material categories">
+      <div class="sm-toolbar">
+        <div class="sm-search">
+          <span class="sm-search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="10.8" cy="10.8" r="6.3" />
+              <path d="m15.6 15.6 4.4 4.4" />
+            </svg>
+          </span>
+          <label class="sm-sr" for="hub-search">Search study collections</label>
+          <input id="hub-search" type="search" placeholder="Search collections, topics or subjects..."
+            autocomplete="off" spellcheck="false" />
+        </div>
+        <div class="sm-seg" role="group" aria-label="Filter collections by availability">
+          <button type="button" class="sm-seg-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="sm-seg-btn" data-filter="available" aria-pressed="false">Available</button>
+          <button type="button" class="sm-seg-btn" data-filter="soon" aria-pressed="false">Coming Soon</button>
+        </div>
+      </div>
+
+      <div class="sm-results-bar">
+        <p class="sm-results" id="hub-count" role="status" aria-live="polite">Showing 6 of 6 collections</p>
+        <button class="sm-clear" id="hub-clear" type="button" hidden>Clear filters</button>
+      </div>
+
+      <div class="sm-grid" id="category-grid"></div>
+
+      <div class="sm-empty" id="hub-empty" hidden>
+        <div class="sm-empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="10.8" cy="10.8" r="6.3" />
+            <path d="m15.6 15.6 4.4 4.4" />
+          </svg>
+        </div>
+        <h3 class="sm-empty-title">No collections found</h3>
+        <p class="sm-empty-text">No study collections match your search. Try a different keyword or reset the filters.</p>
+        <button class="sm-btn sm-btn--ghost" id="hub-empty-clear" type="button">Reset filters</button>
+      </div>
+
+      <noscript>
+        <p class="sm-noscript">Study Materials needs JavaScript enabled to load the collection cards.</p>
+      </noscript>
+    </section>
+  </main>
+
+  <footer class="sm-footer">
+    <div class="sm-footer-inner">
+      <a class="sm-footer-brand" href="index.html">
+        <span class="sm-brand-chip sm-brand-chip--sm">
+          <img src="opensource tech logo.jpeg" alt="" width="28" height="28" />
+        </span>
+        <span>Open Source Tech</span>
+      </a>
+      <p class="sm-footer-tag">Learn. Build. Grow.</p>
+      <p class="sm-footer-copy">&copy; 2026 Open Source Tech Community</p>
+    </div>
+  </footer>
+
+  <script src="study-materials/study-data.js?v=2"></script>
+  <script src="study-materials/study-common.js?v=2"></script>
+  <script src="study-materials/study-hub.js?v=2"></script>
+</body>
+
+</html>

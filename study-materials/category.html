@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Materials — Open Source Tech</title>
+  <meta name="description"
+    content="Browse a curated Open Source Tech study collection. Preview notes online or download the PDF for offline study." />
+  <meta name="author" content="Open Source Tech Community" />
+  <meta name="robots" content="noindex, follow" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Outfit:wght@200;300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="study.css" />
+  <link rel="icon" href="../opensource tech logo.jpeg" type="image/jpeg" />
+  <meta name="theme-color" content="#C9A96E" />
+</head>
+
+<body data-page="category">
+  <a class="sm-skip" href="#main">Skip to content</a>
+  <div class="sm-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="sm-nav">
+    <a class="sm-brand" href="../index.html" aria-label="Open Source Tech — home">
+      <span class="sm-brand-chip">
+        <img src="../opensource tech logo.jpeg" alt="" width="36" height="36" />
+      </span>
+      <span class="sm-brand-name">Open Source Tech</span>
+    </a>
+    <nav class="sm-nav-links" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../study-materials.html" class="is-active">Study Materials</a>
+    </nav>
+    <a class="sm-nav-cta" href="https://chat.whatsapp.com/BqyJTWr9iXh6Z7IisCwiUT" target="_blank" rel="noopener">
+      Join Community
+    </a>
+  </header>
+
+  <main id="main" class="sm-main sm-main--category">
+    <div id="category-root"></div>
+
+    <noscript>
+      <p class="sm-noscript">Study Materials needs JavaScript enabled to load this collection.</p>
+    </noscript>
+  </main>
+
+  <footer class="sm-footer">
+    <div class="sm-footer-inner">
+      <a class="sm-footer-brand" href="../index.html">
+        <span class="sm-brand-chip sm-brand-chip--sm">
+          <img src="../opensource tech logo.jpeg" alt="" width="28" height="28" />
+        </span>
+        <span>Open Source Tech</span>
+      </a>
+      <p class="sm-footer-tag">Learn. Build. Grow.</p>
+      <p class="sm-footer-copy">&copy; 2026 Open Source Tech Community</p>
+    </div>
+  </footer>
+
+  <!-- Resource preview modal -->
+  <div class="sm-modal" id="preview-modal" hidden>
+    <div class="sm-modal-backdrop" data-close></div>
+    <div class="sm-modal-panel" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+      <header class="sm-modal-head">
+        <div class="sm-modal-heading">
+          <p class="sm-modal-eyebrow">Resource Preview</p>
+          <h2 class="sm-modal-title" id="preview-title">Resource</h2>
+          <p class="sm-modal-meta" id="preview-meta"></p>
+        </div>
+        <div class="sm-modal-actions">
+          <a class="sm-btn sm-btn--primary sm-btn--sm" id="preview-download" href="#" download>
+            <span class="sm-btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 4v10.5" />
+                <path d="m7.8 10.5 4.2 4.2 4.2-4.2" />
+                <path d="M4.5 18.5h15" />
+              </svg>
+            </span>
+            Download
+          </a>
+          <button class="sm-modal-close" id="preview-close" type="button" data-close aria-label="Close preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 6 12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </header>
+      <div class="sm-modal-body">
+        <iframe id="preview-frame" title="Resource preview" src="about:blank"></iframe>
+      </div>
+      <footer class="sm-modal-foot">
+        <span>Preview may not load in some mobile browsers — use Download to open the PDF directly.</span>
+        <span class="sm-modal-hint">Press <kbd>Esc</kbd> to close</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="study-data.js?v=2"></script>
+  <script src="study-common.js?v=2"></script>
+  <script src="study-category.js?v=2"></script>
+</body>
+
+</html>

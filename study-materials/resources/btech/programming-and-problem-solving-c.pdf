@@ -1,0 +1,201 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6091 >>
+stream
+BT /F2 8.50 Tf 0.788 0.663 0.431 rg 2.20 Tc 54.00 761.89 Td (B.TECH NOTES - FIRST YEAR) Tj ET
+BT /F2 25.00 Tf 0.102 0.110 0.133 rg 54.00 731.89 Td (Programming and Problem Solving in C) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 700.89 Td (C fundamentals, control flow, functions, arrays, strings, pointers, structures and files - with the) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 684.89 Td (programs that appear most in first-year exams.) Tj ET
+0.788 0.663 0.431 RG 1.60 w 54.00 660.89 m 116.00 660.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 638.89 Td (Programming in C is a first-semester course for most engineering branches. Exams test syntax, output) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 623.39 Td (prediction, short programs and logic building. Practise writing each program by hand once.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 596.89 Td (1. STRUCTURE OF A C PROGRAM) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 587.89 m 541.28 587.89 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 573.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 573.89 Td (Preprocessor directives \(#include <stdio.h>\), global declarations, main\(\) function and user-defined) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 559.09 Td (functions.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 541.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 541.79 Td (main\(\) returns int; return 0; signals successful execution.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 524.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 524.49 Td (Compilation pipeline: source \(.c\) -> preprocessor -> compiler -> assembler -> linker -> executable.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 507.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 507.19 Td (Keywords are lowercase; identifiers start with a letter or underscore and cannot contain spaces.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 489.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 489.89 Td (printf and scanf use format specifiers: %d int, %f float, %lf double, %c char, %s string, %p pointer.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 462.59 Td (2. DATA TYPES, OPERATORS AND CONTROL FLOW) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 453.59 m 541.28 453.59 l S
+0.950 0.940 0.920 rg 54.00 428.99 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 439.59 Td (Type) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 196.44 439.59 Td (Typical size) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 342.62 439.59 Td (Format) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 418.99 Td (char) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 196.44 418.99 Td (1 byte) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 418.99 Td (%c) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 398.39 Td (int) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 196.44 398.39 Td (2 or 4 bytes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 398.39 Td (%d) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 377.79 Td (float) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 196.44 377.79 Td (4 bytes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 377.79 Td (%f) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 357.19 Td (double) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 196.44 357.19 Td (8 bytes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 357.19 Td (%lf) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 336.59 Td (long long) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 196.44 336.59 Td (8 bytes) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 336.59 Td (%lld) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 303.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 303.99 Td (Operator precedence: postfix > multiplicative > additive > relational > equality > logical AND > logical) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 289.19 Td (OR > assignment.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 271.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 271.89 Td (Short-circuit evaluation: in A && B, B is skipped if A is false; in A || B, B is skipped if A is true.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 254.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 254.59 Td (if-else, switch-case \(needs break\), for, while and do-while loops. do-while executes at least once.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 237.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 237.29 Td (break exits the nearest loop or switch; continue skips to the next iteration.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 219.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 219.99 Td (Integer division truncates: 7 / 2 = 3. Cast to float or double for a fractional result: \(float\)7 / 2.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 192.69 Td (3. FUNCTIONS AND RECURSION) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 183.69 m 541.28 183.69 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 169.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 169.69 Td (Function declaration \(prototype\), definition and call. Parameters are passed by value by default.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 152.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 152.39 Td (Use pointers as parameters when the function must modify the caller's variable \(pass by reference\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 135.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 135.09 Td (Recursion needs a base case and a step that moves towards it. Example: factorial\(n\) = n *) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 120.29 Td (factorial\(n-1\), with factorial\(0\) = 1.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 102.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 102.99 Td (Tower of Hanoi moves: 2^n - 1. Fibonacci naive recursion is O\(2^n\); iterative or memoised is O\(n\).) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6686 >>
+stream
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 765.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 765.89 Td (Storage classes: auto \(local, default\), static \(retains value between calls\), extern \(global across files\),) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 751.09 Td (register \(hint for fast access\).) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 723.79 Td (4. ARRAYS AND STRINGS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 714.79 m 541.28 714.79 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 700.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 700.79 Td (An array is a contiguous block of same-type elements; index starts at 0 and there is no bounds) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 685.99 Td (checking.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 668.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 668.69 Td (Size must be a compile-time constant for static arrays; variable-length arrays are optional in modern C.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 651.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 651.39 Td (A 2D array is stored in row-major order; pass it to a function with the column size declared, e.g. int) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 636.59 Td (a[][4].) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 619.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 619.29 Td (A string is a char array ending with the null character '\\0'. "hello" needs 6 bytes.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 601.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 601.99 Td (String functions from <string.h>: strlen, strcpy, strcat, strcmp, strncmp, strchr, strstr.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 584.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 584.69 Td (Never use gets\(\); use fgets\(buffer, size, stdin\) to read a line with spaces safely.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 557.39 Td (5. POINTERS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 548.39 m 541.28 548.39 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 534.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 534.39 Td (A pointer stores the address of another variable: int *p = &x; *p dereferences it.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 517.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 517.09 Td (Pointer arithmetic moves in units of the pointed type: p + 1 advances by sizeof\(*p\) bytes.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 499.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 499.79 Td (*arr and arr[0] are equivalent; arr[i] equals *\(arr + i\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 482.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 482.49 Td (Dynamic memory: malloc \(uninitialised\), calloc \(zeroed\), realloc \(resize\), free \(release\). Always check) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 467.69 Td (for NULL.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 450.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 450.39 Td (Function pointers: int \(*fp\)\(int, int\) = add; call with fp\(2, 3\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 433.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 433.09 Td (Common errors: dangling pointer after free, dereferencing NULL or uninitialised pointers, memory leaks.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 405.79 Td (6. STRUCTURES, UNIONS AND FILES) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 396.79 m 541.28 396.79 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 382.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 382.79 Td (struct groups related fields; access with dot \(.\) for variables and arrow \(->\) for pointers.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 365.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 365.49 Td (typedef struct { ... } Student; lets you write Student s; directly.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 348.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 348.19 Td (union shares one memory block among members; size equals the largest member.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 330.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 330.89 Td (enum defines named integer constants.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 313.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 313.59 Td (File modes: r \(read\), w \(write, truncates\), a \(append\), r+ \(read and write\). Always fclose\(\).) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 296.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 296.29 Td (Functions: fopen, fclose, fprintf, fscanf, fgets, fputs, fread, fwrite, feof, fseek, ftell, rewind.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 268.99 Td (7. MUST-PRACTISE EXAM PROGRAMS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 259.99 m 541.28 259.99 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 245.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 245.99 Td (Check prime, palindrome, Armstrong number, perfect number and factorial.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 228.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 228.69 Td (Fibonacci series with and without recursion; GCD and LCM using Euclid algorithm.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 211.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 211.39 Td (Reverse a number and a string; count vowels, consonants, words and characters.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 194.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 194.09 Td (Sort an array with bubble sort and selection sort; search with linear and binary search.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 176.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 176.79 Td (Matrix addition, multiplication and transpose.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 159.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 159.49 Td (Swap two numbers using pointers; find the largest element using pointers.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 142.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 142.19 Td (Student record management using an array of structures.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 124.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 124.89 Td (Read a file, count lines and words, and copy one file to another.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1160 >>
+stream
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 759.89 Td (8. DEBUGGING AND EXAM TIPS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 750.89 m 541.28 750.89 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 736.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 736.89 Td (Compile with warnings enabled \(-Wall\) and fix every warning before running.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 719.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 719.59 Td (Trace loops on paper with a table of variable values for at least two iterations.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 702.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 702.29 Td (Watch for missing semicolons, mismatched braces, = vs == and off-by-one loop bounds.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 684.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 684.99 Td (In output-prediction questions, remember integer division, pre/post increment and short-circuit rules.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000474 00000 n 
+0000006617 00000 n 
+0000006759 00000 n 
+0000013497 00000 n 
+0000013640 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+14853
+%%EOF

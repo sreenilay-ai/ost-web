@@ -1,0 +1,196 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6084 >>
+stream
+BT /F2 8.50 Tf 0.788 0.663 0.431 rg 2.20 Tc 54.00 761.89 Td (CODING NOTES - INTERVIEW PREP) Tj ET
+BT /F2 25.00 Tf 0.102 0.110 0.133 rg 54.00 731.89 Td (Coding Interview Preparation) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 700.89 Td (A field guide covering the interview process, communication, DSA revision priorities,) Tj ET
+BT /F1 11.50 Tf 0.320 0.340 0.400 rg 54.00 684.89 Td (behavioural answers, system design basics and a 14-day plan.) Tj ET
+0.788 0.663 0.431 RG 1.60 w 54.00 660.89 m 116.00 660.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 638.89 Td (Interview performance is a combination of problem solving, communication and practice. This guide gives) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 623.39 Td (you a structure for all three.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 596.89 Td (1. UNDERSTAND THE FORMAT) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 587.89 m 541.28 587.89 l S
+0.950 0.940 0.920 rg 54.00 563.29 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 573.89 Td (Stage) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 176.95 573.89 Td (Typical focus) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 342.62 573.89 Td (How to prepare) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 553.29 Td (Online assessment) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 553.29 Td (2-3 DSA problems, MCQs) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 553.29 Td (Timed practice, clean inputs and outputs) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 532.69 Td (Technical round 1) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 532.69 Td (DSA and problem solving) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 532.69 Td (Explain approach before coding) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 512.09 Td (Technical round 2) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 512.09 Td (DSA, projects, fundamentals) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 512.09 Td (Know every line on your resume) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 491.49 Td (System design / CS core) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 491.49 Td (Design or OS, DBMS, networks) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 491.49 Td (Trade-offs, not buzzwords) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 470.89 Td (HR / behavioural) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 176.95 470.89 Td (Teamwork, ownership, learning) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 342.62 470.89 Td (Prepare STAR stories) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 432.29 Td (2. COMMUNICATING WHILE YOU CODE) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 423.29 m 541.28 423.29 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 409.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 409.29 Td (Restate the problem and confirm assumptions with an example.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 391.99 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 391.99 Td (State the brute-force idea and its complexity, then propose the optimised approach.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 374.69 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 374.69 Td (Ask clarifying questions about constraints, input size and expected output.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 357.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 357.39 Td (Narrate while typing; silence makes it hard for the interviewer to help you.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 340.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 340.09 Td (Test your code on a small example by hand before declaring it finished.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 322.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 322.79 Td (If stuck, say what you have tried and what you are considering next.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 295.49 Td (3. DSA REVISION PRIORITIES) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 286.49 m 541.28 286.49 l S
+0.950 0.940 0.920 rg 54.00 261.89 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 272.49 Td (Priority) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 137.96 272.49 Td (Topics) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 401.10 272.49 Td (Target practice) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 251.89 Td (Must know) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 251.89 Td (Arrays, strings, hashing, two pointers, sliding window, binary) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 239.29 Td (search) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 401.10 251.89 Td (40-50 problems) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 218.69 Td (High value) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 218.69 Td (Linked lists, stacks, queues, trees, BST, heaps, recursion) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 401.10 218.69 Td (35-40 problems) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 198.09 Td (High value) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 198.09 Td (Graphs: BFS, DFS, topological sort, shortest paths) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 401.10 198.09 Td (20-25 problems) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 177.49 Td (High value) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 177.49 Td (Dynamic programming: 1D, 2D, knapsack, LIS, edit distance) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 401.10 177.49 Td (25-30 problems) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 156.89 Td (Supporting) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 156.89 Td (Bit manipulation, tries, intervals, math) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 401.10 156.89 Td (10-15 problems) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 124.29 Td (Prefer depth over breadth: solve a problem, read one optimal solution, close the editor and re-implement it) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 108.79 Td (from memory a day later. Keep a log of patterns you missed.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6100 >>
+stream
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 759.89 Td (4. BEHAVIOURAL QUESTIONS WITH STAR) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 750.89 m 541.28 750.89 l S
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 736.89 Td (Answer with Situation, Task, Action, Result. Keep each answer to about 90 seconds and end with a) Tj ET
+BT /F1 10.30 Tf 0.320 0.340 0.400 rg 54.00 721.39 Td (measurable or concrete result.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 700.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 700.89 Td (Tell me about a challenging bug you fixed: describe how you isolated the cause and prevented) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 686.09 Td (recurrence.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 668.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 668.79 Td (Tell me about a conflict in a team: show how you listened, found common ground and delivered.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 651.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 651.49 Td (Tell me about a time you failed: take ownership, state the lesson and what changed afterwards.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 634.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 634.19 Td (Why this company or role: connect the product, the team and your skills in two or three sentences.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 606.89 Td (5. SYSTEM DESIGN BASICS) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 597.89 m 541.28 597.89 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 583.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 583.89 Td (Clarify requirements: functional, non-functional \(latency, availability, consistency\), scale estimates.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 566.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 566.59 Td (Sketch the high-level flow: client -> load balancer -> API servers -> cache -> database -> object) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 551.79 Td (storage.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 534.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 534.49 Td (Data model: choose SQL for transactions and relations; NoSQL for flexible schemas or massive) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 519.69 Td (key-value scale.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 502.39 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 502.39 Td (Caching: cache-aside is the default; discuss TTL, eviction and invalidation.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 485.09 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 485.09 Td (Scaling: vertical first, then stateless horizontal scaling, read replicas, sharding, message queues.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 467.79 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 467.79 Td (Reliability: health checks, retries with backoff, idempotency, monitoring and graceful degradation.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 440.49 Td (6. COMMON MISTAKES TO AVOID) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 431.49 m 541.28 431.49 l S
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 417.49 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 417.49 Td (Jumping into code before clarifying the problem.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 400.19 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 400.19 Td (Staying silent while thinking or debugging.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 382.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 382.89 Td (Ignoring edge cases: empty input, duplicates, negative numbers, overflow.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 365.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 365.59 Td (Claiming a complexity without checking nested loops or recursion depth.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 348.29 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 348.29 Td (Giving up instead of asking for a hint and explaining your current direction.) Tj ET
+BT /F2 10.00 Tf 0.788 0.663 0.431 rg 1.30 Tc 54.00 320.99 Td (7. A 14-DAY REVISION PLAN) Tj ET
+0.860 0.870 0.900 RG 0.60 w 54.00 311.99 m 541.28 311.99 l S
+0.950 0.940 0.920 rg 54.00 287.39 487.28 20.60 re f
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 60.00 297.99 Td (Days) Tj ET
+BT /F2 9.20 Tf 0.102 0.110 0.133 rg 137.96 297.99 Td (Focus) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 277.39 Td (1-2) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 277.39 Td (Arrays, strings, hashing, two pointers, sliding window) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 256.79 Td (3-4) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 256.79 Td (Binary search, stacks, queues, linked lists) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 236.19 Td (5-6) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 236.19 Td (Trees, BST, heaps, recursion and backtracking) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 215.59 Td (7) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 215.59 Td (Rest and light review of notes and mistakes log) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 194.99 Td (8-9) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 194.99 Td (Graphs: BFS, DFS, topological sort, shortest paths) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 174.39 Td (10-11) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 174.39 Td (Dynamic programming patterns) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 153.79 Td (12) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 153.79 Td (Mock interview and communication practice) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 133.19 Td (13) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 133.19 Td (CS fundamentals: OS, DBMS, networks, OOP) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 60.00 112.59 Td (14) Tj ET
+BT /F1 9.20 Tf 0.320 0.340 0.400 rg 137.96 112.59 Td (Light revision, behavioural stories, rest) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 562 >>
+stream
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 765.89 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 765.89 Td (Solve at least one problem out loud each day, as if an interviewer is listening.) Tj ET
+BT /F2 10.20 Tf 0.788 0.663 0.431 rg 55.00 748.59 Td (-) Tj ET
+BT /F1 10.20 Tf 0.320 0.340 0.400 rg 70.00 748.59 Td (On the final day, review your mistake log instead of starting new topics.) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 54.00 28 Td (Open Source Tech  |  Study Materials) Tj ET
+BT /F1 7.5 Tf 0.520 0.540 0.600 rg 502.92 28 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000474 00000 n 
+0000006610 00000 n 
+0000006752 00000 n 
+0000012904 00000 n 
+0000013047 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+13661
+%%EOF
