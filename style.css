@@ -535,10 +535,102 @@ body.cursor-hover::before {
 .r-card--link:hover .r-card-go {
   transform: translateX(3px);
 }
+/* Resource icons: animated line-art, palette-driven (champagne gold) */
 .r-icon {
-  font-size: 18px;
-  color: var(--accent-silver);
-  margin-bottom: 8px;
+  width: 22px;
+  height: 22px;
+  margin-bottom: 7px;
+  color: var(--accent-gold);
+  pointer-events: none;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.r-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+
+/* Idle motion — one gentle float shared by all four icons */
+.r-icon .ri-idle {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+  animation: r-icon-float 3.6s ease-in-out infinite;
+}
+@keyframes r-icon-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1px); }
+}
+
+/* Learning Guides — page lifts away from the spine */
+.r-icon .ri-lp {
+  transform-box: view-box;
+  transform-origin: 12px 7.3px;
+  animation: r-icon-page 4.4s ease-in-out infinite;
+}
+@keyframes r-icon-page {
+  0%, 100% { transform: rotate(0deg); }
+  45% { transform: rotate(-2.6deg); }
+}
+
+/* Session Recordings — play mark breathes */
+.r-icon .ri-play {
+  transform-box: view-box;
+  transform-origin: 12.6px 12px;
+  animation: r-icon-play 3.2s ease-in-out infinite;
+}
+@keyframes r-icon-play {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+
+/* Study Materials — text lines draw in, one after another */
+.r-icon .ri-ln {
+  stroke-dasharray: 6.4;
+  stroke-dashoffset: 0;
+  animation: r-icon-line 4.6s ease-in-out infinite;
+}
+.r-icon .ri-ln2 { animation-delay: 0.18s; }
+.r-icon .ri-ln3 { animation-delay: 0.36s; }
+@keyframes r-icon-line {
+  0%, 12% { stroke-dashoffset: 0; }
+  45%, 62% { stroke-dashoffset: 6.4; }
+  95%, 100% { stroke-dashoffset: 0; }
+}
+
+/* Peer Q&A — the two bubbles trade places by a hair */
+.r-icon .ri-b1 {
+  transform-box: view-box;
+  transform-origin: 8.5px 8.2px;
+  animation: r-icon-bubble 4s ease-in-out infinite;
+}
+.r-icon .ri-b2 {
+  transform-box: view-box;
+  transform-origin: 15.5px 16.7px;
+  animation: r-icon-bubble 4s ease-in-out infinite reverse;
+}
+@keyframes r-icon-bubble {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-0.9px); }
+}
+
+/* Hover / keyboard focus: lift the icon and let the idle motion sharpen */
+.r-card:hover .r-icon,
+.r-card:focus-visible .r-icon {
+  transform: scale(1.09);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .r-icon,
+  .r-icon * {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 .r-card strong {
   font-family: var(--font-sans);
