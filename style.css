@@ -500,9 +500,19 @@ body.cursor-hover::before {
 .r-card:hover {
   background: rgba(255,255,255,0.85);
 }
-.r-card--link {
+.r-card--link,
+.r-card--link:link,
+.r-card--link:visited,
+.r-card--link:hover,
+.r-card--link:focus,
+.r-card--link:focus-visible,
+.r-card--link:active {
   text-decoration: none;
   color: inherit;
+}
+/* The <a> wraps strong/p/icon — decoration must be killed there too */
+.r-card--link * {
+  text-decoration: none;
 }
 .r-card--link:hover {
   border-color: rgba(201,169,110,0.65);
